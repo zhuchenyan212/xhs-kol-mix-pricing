@@ -1,0 +1,38 @@
+{
+  "name": "xhs-kol-mix-pricing",
+  "version": "1.0.2",
+  "description": "小红书达人组合怎么做？面向小红书投放与达人运营负责人的达人组合与报价谈判顾问 Skill。覆盖小红书运营中的达人组合、报价谈判、达人报价、预算分配、合作费率、商单成本等高频问题；",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "xhs-kol-mix-pricing",
+    "plugin_name": "小红书达人组合与报价谈判顾问",
+    "skill_id": "xhs-kol-mix-pricing",
+    "skill_name": "小红书达人组合与报价谈判顾问",
+    "task_label": "达人组合"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs"
+  },
+  "keywords": [
+    "小红书",
+    "小红书运营",
+    "种草",
+    "笔记",
+    "私域运营",
+    "xiaohongshu",
+    "rednote",
+    "xhs",
+    "达人报价",
+    "报价谈判",
+    "达人组合",
+    "商单成本",
+    "费率"
+  ]
+}
